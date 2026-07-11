@@ -3,7 +3,8 @@
 A clean, self-hosted Retrieval-Augmented Generation (RAG) pipeline built natively in n8n. This system separates data ingestion from retrieval, leveraging a shared Ollama embedding model to ensure identical vector mappings across both pipelines.
 
 ## 🚀 Architecture Overview
-![n8n RAG Workflow](./assets/workflow_diagram.png)
+<img width="1630" height="640" alt="workflow_diagram" src="https://github.com/user-attachments/assets/e61157d0-f7e0-4e08-af43-da14956bcd3f" />
+
 
 The project consists of two core sub-workflows:
 1. **Load Data Flow:** Ingests raw files, processes them through a data loader, chunks the text, generates vector embeddings via Ollama, and inserts them into a vector store.
